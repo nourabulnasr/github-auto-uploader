@@ -1,0 +1,22 @@
+# GitHub Auto Uploader 🚀
+
+Tired of manually pushing every project to GitHub?  
+This Python script automates the entire process:
+
+### ✅ What It Does:
+- Initializes each project folder as a Git repo
+- Creates a matching GitHub repository via the GitHub API
+- Pushes the code in one command
+
+### 🧠 Ideal For:
+- Students with many projects
+- Kaggle notebooks
+- Lazy developers (like me 😴)
+
+### 💻 How to Use:
+1. Install Python & Git
+2. Create a GitHub Personal Access Token
+3. Set your `GITHUB_USERNAME`, `GITHUB_TOKEN`, and `PROJECT_PATHS` in the script
+4. Run:
+```bash
+python auto_push_to_github.py
